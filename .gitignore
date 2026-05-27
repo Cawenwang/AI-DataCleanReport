@@ -1,0 +1,5 @@
+api_cache.json
+trial_count.json
+__pycache__/
+*.pyc
+.env
